@@ -37,7 +37,7 @@ surveillance strategies detect emerging threats soonest?
 {% include theme-pubs.html theme="t2" %}
 
 
-## Prediction where the data are limited
+## Predicting emerging outbreaks with limited data
 
 Forecasts are most valuable and most challenging where data are scarce, for example in emerging outbreaks or settings with limited surveillance capacity. To improve forecasts, I investigate where predictive signal can be transferred across geographies, pathogens, and datasets, for example to predict the spread of Zika from dengue data. 
 
