@@ -42,7 +42,7 @@ I am an **infectious disease modeler** and Research Associate at the Harvard T. 
 
 My work covers multiple diseases, with a recent focus on **dengue** and **drug-resistant gonorrhea**. 
 
-I am especially interested in combating infectious diseases in **low-resource settings** and a work with a range of partners to design surveillance systems and inform policy.
+I am especially interested in combating infectious diseases in **low-resource settings** and work with a range of partners to design surveillance systems and inform policy.
 
 
 
